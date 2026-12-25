@@ -1,0 +1,52 @@
+condition,session,round,status,minutes_noted,analyzed,researcher_note
+RAG AI,rag_1,1,Incomplete,,no,"Initiated session with a predefined physical interaction concept and requested a narrative. Selected an AI idea and made iterative requests to adapt formatting, context, and objectives specifically for the Protobject platform."
+RAG AI,rag_1,2,Complete (Invalid),,no,No associated chat log available for analysis.
+RAG AI,rag_1,3,Complete,,yes,
+RAG AI,rag_2,1,Complete,,yes,
+RAG AI,rag_2,2,Complete,,yes,
+RAG AI,rag_2,3,Complete,,yes,
+RAG AI,rag_3,1,Complete,,yes,
+RAG AI,rag_3,2,Complete,,yes,
+RAG AI,rag_3,3,Complete,,yes,
+RAG AI,rag_4,1,Complete,,yes,
+RAG AI,rag_4,2,Complete,,yes,
+RAG AI,rag_4,3,Complete,,yes,
+RAG AI,rag_5,1,Almost Complete,,no,"Provided a specific math objective and requested a guide utilizing all Bloom's taxonomy skills. Ultimately discarded the AI's generated activity, choosing to manually fill the template with their own pre-existing idea."
+RAG AI,rag_5,2,Complete,,yes,
+RAG AI,rag_5,3,Complete,,yes,
+RAG AI,rag_6,1,Complete,,yes,
+RAG AI,rag_6,2,Empty,,no,Requested a vocational orientation activity. Did not progress past the initial idea generation phase or complete the template.
+RAG AI,rag_6,3,Complete,,yes,
+RAG AI,rag_7,1,Complete,,yes,
+RAG AI,rag_7,2,Complete,,yes,
+RAG AI,rag_7,3,Empty,,no,"Bypassed the ideation phase, directly demanding a completed class template multiple times without success."
+Scaffolded AI,standard_1,1,Complete,,yes,
+Scaffolded AI,standard_1,2,Complete,,yes,
+Scaffolded AI,standard_1,3,Complete,,yes,
+Scaffolded AI,standard_2,1,Complete (Invalid),,no,Chat log missing. Activity appears AI-generated but may not have utilized the designated system.
+Scaffolded AI,standard_2,2,Complete,,yes,
+Scaffolded AI,standard_2,3,Empty,,no,"Answered questions and generated an idea, but failed to complete the activity template."
+Scaffolded AI,standard_3,1,Generates 3 Complete Activities (Only first activity considered for analysis),,yes,
+Scaffolded AI,standard_3,2,Complete,,yes,
+Scaffolded AI,standard_3,3,Complete,,yes,
+Scaffolded AI,standard_4,1,Complete,,yes,
+Scaffolded AI,standard_4,2,Complete,,yes,
+Scaffolded AI,standard_4,3,Complete,,yes,
+Scaffolded AI,standard_5,1,Complete,,yes,
+Scaffolded AI,standard_5,2,Complete,,yes,
+Scaffolded AI,standard_5,3,Complete,,yes,
+Scaffolded AI,standard_6,1,Empty,,no,No chat log available.
+Scaffolded AI,standard_6,2,Complete,,yes,
+Scaffolded AI,standard_6,3,Complete,,yes,
+Scaffolded AI,standard_7,1,Complete (Invalid),,no,Utilized unavailable legacy features (Deep Research / Gemini Whiteboard). Data invalid.
+Scaffolded AI,standard_7,2,Incorrect,,no,"Iteratively requested motivational narratives for seismic movements, ignoring the AI's structural proposals. Ultimately selected an idea but filled the final template incorrectly."
+Scaffolded AI,standard_7,3,Complete,,yes,
+Human-Human,human_1,1,Complete,20,yes,"The participants debated whether to frame the activity around Mathematics or Chemistry, noting their preference for direct data since they do not consider themselves ""humanist"". They decided on a transversal approach focused on gathering noise level data to graph, which they checked if it was possible on protobject, and interpret. They experienced some hesitation formulating guiding questions , but agreed to use a 10-minute noise measurement visualized by a color-coded ""traffic light"" lamp system. During the design process, they were briefly distracted by off-topic joking."
+Human-Human,human_1,2,Complete,26,yes,"The participants collaborated to create a Technology and Physics activity analyzing series and parallel circuits, aligning it with their school program. The group lost significant time on an off-topic tangent. Because they lacked specific physical components like resistors, they creatively used the inclination sensor to represent electrical resistance, framing it within a narrative of helping a neighbor at a social camp whose lights are malfunctioning. They also engaged in other off-topic conversation."
+Human-Human,human_1,3,Complete,10,no,Utilized Gemini AI outside the designated framework (excluded from core analysis).
+Human-Human,human_2,1,Complete,17,yes,"The participants designed a middle school activity focusing on classifying natural resources across Chile's macro-zones. They recalled past Kahoot-style activities , deciding to use the inclination sensor so students could tilt their phones left for ""non-renewable"" and right for ""renewable"" resources. The team completely went off-topic for a while. Despite this, they successfully established game mechanics and tried to play it in protobject like restarting upon a mistake and passing the phone, with extensions including a hit counter and a prize for completing all zones."
+Human-Human,human_2,2,Almost Complete (Missing Title),26,yes,"The group aimed to teach computational thinking in mathematics. However, the participants got heavily side-tracked by off-topic conversation, on which they spent considerable time. Additionally, they lost time discussing how to create and train custom AI ""gems"" instead of focusing on the manual activity design, leaving the final written artifact somewhat disjointed."
+Human-Human,human_2,3,Complete,23,yes,"The participants designed an interdisciplinary Math and Physics activity for high school students focusing on calculating speed using a phone's accelerometer, which they physically tried using in protobject. They debated whether the focus should lean more towards math or physics. They spent time planning the real-world logistics of how students would ask permission to leave the classroom to measure the speed of younger students. Students would then compare manually calculated speeds to the accelerometer data. The session concluded with a philosophical tangent about Zeno's paradox of the turtle."
+Human-Human,human_3,1,Complete,17,yes,"The group focused on designing a noise pollution activity for first-year high school students. They started with confusion regarding the template and what specific objective they were supposed to achieve. They lost time debating the exact decibel ranges, struggling to remember the specific thresholds for normal noise, danger, and pain (120 decibels). They also spent time discussing the practical logistics of testing the noise levels during school recess. Ultimately, they decided to use an audio reproducer to generate alerts and a 7x7 drawing to display different colors based on the sound range."
+Human-Human,human_3,2,Complete,26,yes,"The group came up with the idea of a navigation activity using a compass, trying the protobject compass, creating a narrative about a pirate ship crew hiding a treasure. Participants expressed difficulty and lost time adjusting to creating the activity entirely ""by hand"" without AI assistance. They went on a tangent discussing the difference between magnetic north and true north, and how maps are physically oriented. They also had an off-topic conversation. The activity's goal was for one group to hide an object and write specific step-by-step instructions for another group to follow."
+Human-Human,human_3,3,Almost Complete (Missing Extension),20,yes,"The participants aimed to create a mathematics and physics activity using the phone's accelerometer to calculate running speed based on time and distance. They tested the functionality in protobject. They were briefly distracted trying to figure out if they were allowed to use AI generators for this round. They spent time comparing manual creation to AI, noting that the AI formats things better and makes the code easier to read. Students would gather data to build a comparative table, formulate hypotheses, and analyze statistics , and the session ended with off-topic banter."

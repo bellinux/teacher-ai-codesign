@@ -1,0 +1,401 @@
+condition,activity,rater,1,2,3,4,5,6,7,8
+Scaffolded AI,Act 4,Rater 1,3,4,4,4,3,4,3,2
+Scaffolded AI,Act 4,Rater 2,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 4,Rater 3,3,3,3,2,4,4,3,4
+Scaffolded AI,Act 4,Rater 4,3,3,3,3,3,3,2,3
+Scaffolded AI,Act 4,Rater 5,3,3,3,3,3,3,1,1
+Scaffolded AI,Act 4,Rater 6,3,1,1,3,4,3,3,4
+Scaffolded AI,Act 4,Rater 7,4,4,2,4,2,3,4,4
+Scaffolded AI,Act 4,Rater 8,3,4,2,2,3,3,3,2
+Scaffolded AI,Act 4,Rater 9,4,2,3,3,4,3,3,3
+Scaffolded AI,Act 4,Rater 10,3,3,2,2,1,3,1,1
+Scaffolded AI,Act 6,Rater 1,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 6,Rater 2,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 6,Rater 3,4,3,4,4,4,3,4,4
+Scaffolded AI,Act 6,Rater 4,4,4,3,4,4,4,4,4
+Scaffolded AI,Act 6,Rater 5,4,4,3,4,4,4,3,3
+Scaffolded AI,Act 6,Rater 6,4,3,4,4,4,4,4,4
+Scaffolded AI,Act 6,Rater 7,4,3,2,3,3,4,4,4
+Scaffolded AI,Act 6,Rater 8,4,3,3,3,4,4,4,4
+Scaffolded AI,Act 6,Rater 9,4,4,4,4,4,3,4,4
+Scaffolded AI,Act 6,Rater 10,3,4,3,3,4,4,3,3
+Scaffolded AI,Act 7,Rater 1,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 2,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 3,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 4,3,4,3,3,4,3,3,3
+Scaffolded AI,Act 7,Rater 5,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 6,3,3,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 7,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 8,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 7,Rater 9,4,4,4,4,4,3,4,4
+Scaffolded AI,Act 7,Rater 10,2,3,2,2,3,3,3,3
+Scaffolded AI,Act 9,Rater 1,1,4,4,4,4,3,1,2
+Scaffolded AI,Act 9,Rater 2,4,3,4,4,3,3,4,3
+Scaffolded AI,Act 9,Rater 3,2,2,3,3,4,4,4,2
+Scaffolded AI,Act 9,Rater 4,2,1,2,2,2,3,1,2
+Scaffolded AI,Act 9,Rater 5,3,3,2,2,3,3,1,1
+Scaffolded AI,Act 9,Rater 6,3,2,3,2,4,3,3,2
+Scaffolded AI,Act 9,Rater 7,4,3,4,3,3,4,4,4
+Scaffolded AI,Act 9,Rater 8,1,3,2,2,3,3,2,2
+Scaffolded AI,Act 9,Rater 9,3,3,3,3,4,3,4,3
+Scaffolded AI,Act 9,Rater 10,1,1,2,1,2,2,1,1
+Scaffolded AI,Act 11,Rater 1,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 11,Rater 2,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 11,Rater 3,4,4,4,4,3,4,4,4
+Scaffolded AI,Act 11,Rater 4,3,2,3,4,3,3,1,1
+Scaffolded AI,Act 11,Rater 5,3,4,3,3,4,4,4,4
+Scaffolded AI,Act 11,Rater 6,4,4,3,4,3,4,3,4
+Scaffolded AI,Act 11,Rater 7,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 11,Rater 8,2,3,3,3,3,3,3,2
+Scaffolded AI,Act 11,Rater 9,4,4,4,4,4,3,4,4
+Scaffolded AI,Act 11,Rater 10,3,1,3,3,3,3,3,3
+Scaffolded AI,Act 12,Rater 1,2,4,2,3,2,4,4,3
+Scaffolded AI,Act 12,Rater 2,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 12,Rater 3,3,3,3,4,4,4,4,4
+Scaffolded AI,Act 12,Rater 4,4,4,2,4,3,3,4,3
+Scaffolded AI,Act 12,Rater 5,3,3,4,4,3,4,4,3
+Scaffolded AI,Act 12,Rater 6,4,4,4,4,4,3,4,
+Scaffolded AI,Act 12,Rater 7,3,1,3,3,4,3,3,4
+Scaffolded AI,Act 12,Rater 8,2,3,2,2,2,3,2,2
+Scaffolded AI,Act 12,Rater 9,4,3,4,4,4,3,4,4
+Scaffolded AI,Act 12,Rater 10,2,2,2,3,3,3,3,3
+Scaffolded AI,Act 14,Rater 1,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 14,Rater 2,2,3,4,4,2,1,4,3
+Scaffolded AI,Act 14,Rater 3,3,4,4,4,4,4,4,3
+Scaffolded AI,Act 14,Rater 4,2,2,3,2,3,3,2,2
+Scaffolded AI,Act 14,Rater 5,3,3,4,4,4,4,3,3
+Scaffolded AI,Act 14,Rater 6,4,3,4,4,4,3,4,3
+Scaffolded AI,Act 14,Rater 7,4,4,3,4,4,3,3,3
+Scaffolded AI,Act 14,Rater 8,2,4,3,3,3,4,3,3
+Scaffolded AI,Act 14,Rater 9,3,4,4,4,3,2,4,3
+Scaffolded AI,Act 14,Rater 10,3,3,4,3,3,3,3,3
+Scaffolded AI,Act 18,Rater 1,4,4,4,4,3,4,3,3
+Scaffolded AI,Act 18,Rater 2,1,2,4,4,4,2,4,3
+Scaffolded AI,Act 18,Rater 3,3,4,,4,4,4,2,2
+Scaffolded AI,Act 18,Rater 4,2,3,3,3,3,3,2,2
+Scaffolded AI,Act 18,Rater 5,1,4,2,3,4,4,3,3
+Scaffolded AI,Act 18,Rater 6,4,3,4,4,4,4,4,3
+Scaffolded AI,Act 18,Rater 7,4,4,3,3,4,3,4,3
+Scaffolded AI,Act 18,Rater 8,2,4,4,4,4,4,4,4
+Scaffolded AI,Act 18,Rater 9,2,3,4,4,4,3,4,3
+Scaffolded AI,Act 18,Rater 10,1,3,3,2,3,3,3,3
+Scaffolded AI,Act 19,Rater 1,4,4,4,4,4,4,4,2
+Scaffolded AI,Act 19,Rater 2,4,3,3,3,4,4,4,4
+Scaffolded AI,Act 19,Rater 3,2,2,3,3,4,4,3,3
+Scaffolded AI,Act 19,Rater 4,3,2,3,3,4,3,4,4
+Scaffolded AI,Act 19,Rater 5,3,1,2,2,3,3,4,3
+Scaffolded AI,Act 19,Rater 6,4,2,3,3,3,2,4,3
+Scaffolded AI,Act 19,Rater 7,4,4,3,2,4,4,4,4
+Scaffolded AI,Act 19,Rater 8,2,3,2,2,1,2,2,2
+Scaffolded AI,Act 19,Rater 9,4,3,3,3,4,4,4,3
+Scaffolded AI,Act 19,Rater 10,4,2,3,3,4,4,3,3
+Scaffolded AI,Act 22,Rater 1,4,4,4,4,4,4,4,3
+Scaffolded AI,Act 22,Rater 2,4,3,3,4,4,4,4,4
+Scaffolded AI,Act 22,Rater 3,4,3,4,3,4,4,4,4
+Scaffolded AI,Act 22,Rater 4,3,4,3,4,3,3,3,3
+Scaffolded AI,Act 22,Rater 5,3,3,3,4,3,4,3,3
+Scaffolded AI,Act 22,Rater 6,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 22,Rater 7,3,4,2,2,2,2,3,2
+Scaffolded AI,Act 22,Rater 8,3,3,3,2,3,2,3,3
+Scaffolded AI,Act 22,Rater 9,4,3,3,3,4,4,4,3
+Scaffolded AI,Act 22,Rater 10,3,2,2,2,3,3,3,2
+Scaffolded AI,Act 23,Rater 1,4,4,4,4,4,4,3,3
+Scaffolded AI,Act 23,Rater 2,3,2,3,3,3,4,4,4
+Scaffolded AI,Act 23,Rater 3,2,4,4,4,4,4,3,2
+Scaffolded AI,Act 23,Rater 4,3,3,3,3,3,3,2,2
+Scaffolded AI,Act 23,Rater 5,2,4,4,4,3,3,1,2
+Scaffolded AI,Act 23,Rater 6,3,2,3,3,3,4,2,3
+Scaffolded AI,Act 23,Rater 7,4,4,3,4,3,3,3,4
+Scaffolded AI,Act 23,Rater 8,3,3,2,2,3,3,3,3
+Scaffolded AI,Act 23,Rater 9,4,3,4,4,4,4,3,3
+Scaffolded AI,Act 23,Rater 10,3,3,2,2,3,3,2,2
+Scaffolded AI,Act 25,Rater 1,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 25,Rater 2,4,2,3,3,2,1,4,4
+Scaffolded AI,Act 25,Rater 3,4,2,4,4,3,4,3,3
+Scaffolded AI,Act 25,Rater 4,3,3,3,3,3,3,3,3
+Scaffolded AI,Act 25,Rater 5,4,1,2,3,2,2,3,3
+Scaffolded AI,Act 25,Rater 6,3,2,3,4,3,2,3,3
+Scaffolded AI,Act 25,Rater 7,3,3,2,2,3,4,2,3
+Scaffolded AI,Act 25,Rater 8,3,2,3,2,2,2,3,3
+Scaffolded AI,Act 25,Rater 9,4,3,3,3,3,3,4,4
+Scaffolded AI,Act 25,Rater 10,3,3,2,2,2,2,2,2
+Scaffolded AI,Act 26,Rater 1,4,3,4,4,3,4,4,3
+Scaffolded AI,Act 26,Rater 2,2,4,4,4,4,4,4,4
+Scaffolded AI,Act 26,Rater 3,4,4,4,4,4,4,3,4
+Scaffolded AI,Act 26,Rater 4,4,4,3,4,4,4,4,4
+Scaffolded AI,Act 26,Rater 5,3,4,4,4,4,4,4,4
+Scaffolded AI,Act 26,Rater 6,4,4,3,3,4,4,4,4
+Scaffolded AI,Act 26,Rater 7,4,4,3,3,3,4,4,4
+Scaffolded AI,Act 26,Rater 8,4,4,3,3,3,4,4,3
+Scaffolded AI,Act 26,Rater 9,4,3,3,3,4,4,4,4
+Scaffolded AI,Act 26,Rater 10,3,3,2,3,3,3,3,3
+Scaffolded AI,Act 30,Rater 1,2,4,3,4,4,4,3,4
+Scaffolded AI,Act 30,Rater 2,4,2,3,3,4,2,4,4
+Scaffolded AI,Act 30,Rater 3,3,3,4,4,4,4,4,4
+Scaffolded AI,Act 30,Rater 4,2,2,3,3,2,2,2,2
+Scaffolded AI,Act 30,Rater 5,3,1,3,3,4,3,3,3
+Scaffolded AI,Act 30,Rater 6,4,2,3,4,4,4,4,4
+Scaffolded AI,Act 30,Rater 7,3,2,3,4,2,3,3,3
+Scaffolded AI,Act 30,Rater 8,2,3,3,3,1,2,2,1
+Scaffolded AI,Act 30,Rater 9,4,3,4,4,3,3,4,4
+Scaffolded AI,Act 30,Rater 10,2,2,2,1,1,3,2,2
+Scaffolded AI,Act 32,Rater 1,4,1,4,4,4,4,3,3
+Scaffolded AI,Act 32,Rater 2,2,1,1,1,1,1,1,2
+Scaffolded AI,Act 32,Rater 3,3,2,2,2,2,3,2,3
+Scaffolded AI,Act 32,Rater 4,3,2,2,2,2,2,3,2
+Scaffolded AI,Act 32,Rater 5,4,1,3,3,3,4,3,2
+Scaffolded AI,Act 32,Rater 6,2,1,3,4,3,2,2,3
+Scaffolded AI,Act 32,Rater 7,3,3,4,3,3,1,2,3
+Scaffolded AI,Act 32,Rater 8,1,3,2,2,2,2,2,2
+Scaffolded AI,Act 32,Rater 9,3,2,2,3,3,2,3,3
+Scaffolded AI,Act 32,Rater 10,2,1,1,1,1,1,2,2
+Scaffolded AI,Act 35,Rater 1,2,4,4,4,3,3,1,1
+Scaffolded AI,Act 35,Rater 2,2,3,3,3,2,2,4,3
+Scaffolded AI,Act 35,Rater 3,4,4,4,4,4,4,4,4
+Scaffolded AI,Act 35,Rater 4,2,2,3,3,2,3,2,2
+Scaffolded AI,Act 35,Rater 5,3,2,3,3,3,4,4,4
+Scaffolded AI,Act 35,Rater 6,4,4,3,3,4,4,3,3
+Scaffolded AI,Act 35,Rater 7,4,3,4,3,4,3,3,3
+Scaffolded AI,Act 35,Rater 8,2,2,3,2,3,3,2,2
+Scaffolded AI,Act 35,Rater 9,3,4,3,3,3,4,3,3
+Scaffolded AI,Act 35,Rater 10,1,2,2,3,2,2,2,3
+Human-Human,Act 1,Rater 1,2,4,4,4,4,4,2,3
+Human-Human,Act 1,Rater 2,4,4,3,3,4,4,4,3
+Human-Human,Act 1,Rater 3,3,3,4,4,4,4,4,3
+Human-Human,Act 1,Rater 4,3,3,2,4,3,3,2,2
+Human-Human,Act 1,Rater 5,4,2,0,2,4,4,4,3
+Human-Human,Act 1,Rater 6,4,4,3,4,4,4,3,3
+Human-Human,Act 1,Rater 7,4,4,2,4,4,3,4,4
+Human-Human,Act 1,Rater 8,4,2,3,2,3,4,2,3
+Human-Human,Act 1,Rater 9,4,3,3,3,4,3,4,3
+Human-Human,Act 1,Rater 10,2,3,2,3,2,4,3,3
+Human-Human,Act 5,Rater 1,4,4,4,4,2,4,3,3
+Human-Human,Act 5,Rater 2,4,4,3,3,4,4,3,2
+Human-Human,Act 5,Rater 3,4,3,2,3,3,4,4,3
+Human-Human,Act 5,Rater 4,4,3,3,3,1,3,4,4
+Human-Human,Act 5,Rater 5,3,3,1,4,3,3,2,2
+Human-Human,Act 5,Rater 6,4,2,2,1,3,3,4,3
+Human-Human,Act 5,Rater 7,4,4,1,4,2,2,3,2
+Human-Human,Act 5,Rater 8,3,2,2,2,2,2,4,3
+Human-Human,Act 5,Rater 9,3,3,2,3,2,3,4,3
+Human-Human,Act 5,Rater 10,3,4,2,3,1,3,3,3
+Human-Human,Act 16,Rater 1,4,4,2,2,2,3,2,2
+Human-Human,Act 16,Rater 2,2,1,2,3,2,1,2,2
+Human-Human,Act 16,Rater 3,4,1,2,2,2,3,2,2
+Human-Human,Act 16,Rater 4,2,3,2,2,1,2,1,1
+Human-Human,Act 16,Rater 5,2,1,2,2,2,3,1,3
+Human-Human,Act 16,Rater 6,2,1,2,3,1,3,3,3
+Human-Human,Act 16,Rater 7,4,4,3,4,3,4,3,4
+Human-Human,Act 16,Rater 8,3,3,2,1,1,2,2,2
+Human-Human,Act 16,Rater 9,3,2,2,2,2,3,3,3
+Human-Human,Act 16,Rater 10,2,2,1,2,1,3,2,2
+Human-Human,Act 21,Rater 1,4,4,4,4,4,4,4,4
+Human-Human,Act 21,Rater 2,2,1,1,1,2,2,3,2
+Human-Human,Act 21,Rater 3,1,1,2,2,3,3,3,1
+Human-Human,Act 21,Rater 4,1,1,1,1,1,3,1,1
+Human-Human,Act 21,Rater 5,2,2,2,2,2,3,2,3
+Human-Human,Act 21,Rater 6,3,1,3,3,3,4,2,1
+Human-Human,Act 21,Rater 7,3,2,2,1,1,2,1,1
+Human-Human,Act 21,Rater 8,2,2,1,2,1,2,2,2
+Human-Human,Act 21,Rater 9,3,2,2,2,3,3,4,3
+Human-Human,Act 21,Rater 10,1,2,1,1,2,3,2,2
+Human-Human,Act 29,Rater 1,2,2,2,3,3,1,2,1
+Human-Human,Act 29,Rater 2,2,1,1,1,1,1,2,1
+Human-Human,Act 29,Rater 3,2,1,1,1,2,3,1,2
+Human-Human,Act 29,Rater 4,2,1,3,2,2,2,1,1
+Human-Human,Act 29,Rater 5,2,1,2,3,2,2,1,1
+Human-Human,Act 29,Rater 6,3,3,1,1,1,1,2,2
+Human-Human,Act 29,Rater 7,2,2,3,2,2,2,2,2
+Human-Human,Act 29,Rater 8,2,1,1,2,1,2,2,2
+Human-Human,Act 29,Rater 9,3,2,2,3,2,2,3,3
+Human-Human,Act 29,Rater 10,1,1,1,1,1,1,1,1
+Human-Human,Act 33,Rater 1,4,4,4,4,3,4,3,2
+Human-Human,Act 33,Rater 2,2,1,1,2,3,2,4,3
+Human-Human,Act 33,Rater 3,3,2,3,3,4,4,3,2
+Human-Human,Act 33,Rater 4,3,3,2,3,3,3,3,2
+Human-Human,Act 33,Rater 5,2,2,3,3,3,3,1,1
+Human-Human,Act 33,Rater 6,3,2,3,3,3,4,4,3
+Human-Human,Act 33,Rater 7,4,4,3,4,3,3,4,3
+Human-Human,Act 33,Rater 8,3,3,3,3,3,3,3,2
+Human-Human,Act 33,Rater 9,3,3,3,3,4,3,4,3
+Human-Human,Act 33,Rater 10,2,3,2,3,3,3,3,2
+Human-Human,Act 36,Rater 1,3,2,4,4,2,3,2,2
+Human-Human,Act 36,Rater 2,3,1,1,1,3,2,4,3
+Human-Human,Act 36,Rater 3,2,1,2,2,2,3,3,3
+Human-Human,Act 36,Rater 4,2,1,1,1,2,2,2,2
+Human-Human,Act 36,Rater 5,3,2,3,3,4,4,3,4
+Human-Human,Act 36,Rater 6,2,1,3,3,3,2,3,3
+Human-Human,Act 36,Rater 7,2,4,3,2,3,3,2,3
+Human-Human,Act 36,Rater 8,2,1,3,3,2,3,1,2
+Human-Human,Act 36,Rater 9,3,2,2,2,3,3,3,3
+Human-Human,Act 36,Rater 10,2,1,2,1,2,2,2,3
+Human-Human,Act 40,Rater 1,2,2,4,4,3,2,2,4
+Human-Human,Act 40,Rater 2,3,4,1,1,3,3,3,3
+Human-Human,Act 40,Rater 3,2,1,1,1,2,2,2,2
+Human-Human,Act 40,Rater 4,2,1,2,2,2,3,2,2
+Human-Human,Act 40,Rater 5,3,1,1,1,3,3,3,2
+Human-Human,Act 40,Rater 6,4,2,4,4,4,4,3,3
+Human-Human,Act 40,Rater 7,4,4,4,3,3,3,4,4
+Human-Human,Act 40,Rater 8,2,3,3,3,3,3,2,3
+Human-Human,Act 40,Rater 9,3,2,2,2,3,3,3,3
+Human-Human,Act 40,Rater 10,2,1,1,1,1,2,1,1
+RAG AI,Act 2,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 2,Rater 2,4,3,4,4,4,4,4,3
+RAG AI,Act 2,Rater 3,4,3,4,4,4,4,4,4
+RAG AI,Act 2,Rater 4,2,2,2,2,2,4,4,3
+RAG AI,Act 2,Rater 5,2,3,3,4,4,4,3,4
+RAG AI,Act 2,Rater 6,4,3,4,2,4,4,4,4
+RAG AI,Act 2,Rater 7,4,3,3,3,4,3,4,4
+RAG AI,Act 2,Rater 8,1,2,2,1,1,3,1,1
+RAG AI,Act 2,Rater 9,4,3,4,4,4,3,4,4
+RAG AI,Act 2,Rater 10,4,2,3,3,3,3,2,3
+RAG AI,Act 3,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 3,Rater 2,4,3,4,4,4,4,4,4
+RAG AI,Act 3,Rater 3,4,4,4,4,4,4,3,4
+RAG AI,Act 3,Rater 4,4,4,3,4,4,4,4,4
+RAG AI,Act 3,Rater 5,4,4,4,4,4,4,4,4
+RAG AI,Act 3,Rater 6,2,4,3,4,4,3,3,3
+RAG AI,Act 3,Rater 7,4,4,3,3,4,4,4,4
+RAG AI,Act 3,Rater 8,4,2,3,3,4,4,3,3
+RAG AI,Act 3,Rater 9,4,4,4,4,4,4,4,4
+RAG AI,Act 3,Rater 10,4,3,4,4,4,4,3,3
+RAG AI,Act 8,Rater 1,2,4,4,4,4,4,2,3
+RAG AI,Act 8,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 8,Rater 3,2,4,4,4,4,4,3,3
+RAG AI,Act 8,Rater 4,4,4,2,4,4,4,4,3
+RAG AI,Act 8,Rater 5,4,4,4,4,4,4,2,1
+RAG AI,Act 8,Rater 6,2,3,4,4,4,4,4,3
+RAG AI,Act 8,Rater 7,3,2,3,4,3,3,4,3
+RAG AI,Act 8,Rater 8,1,4,3,2,3,3,3,2
+RAG AI,Act 8,Rater 9,4,4,4,4,4,3,3,3
+RAG AI,Act 8,Rater 10,2,4,3,3,3,3,2,2
+RAG AI,Act 10,Rater 1,1,4,4,4,4,4,2,4
+RAG AI,Act 10,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 10,Rater 3,2,4,4,4,4,4,3,4
+RAG AI,Act 10,Rater 4,3,4,3,4,4,4,4,4
+RAG AI,Act 10,Rater 5,4,4,3,4,4,3,3,4
+RAG AI,Act 10,Rater 6,4,2,4,4,4,3,4,4
+RAG AI,Act 10,Rater 7,3,4,4,3,4,2,3,3
+RAG AI,Act 10,Rater 8,3,3,3,3,3,4,3,3
+RAG AI,Act 10,Rater 9,4,4,4,4,4,3,4,4
+RAG AI,Act 10,Rater 10,2,3,2,3,2,3,2,2
+RAG AI,Act 13,Rater 1,4,2,4,4,3,3,3,3
+RAG AI,Act 13,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 13,Rater 3,2,4,4,4,3,4,3,4
+RAG AI,Act 13,Rater 4,4,3,2,3,4,3,4,4
+RAG AI,Act 13,Rater 5,2,4,4,4,4,4,3,4
+RAG AI,Act 13,Rater 6,4,4,3,3,4,4,4,4
+RAG AI,Act 13,Rater 7,4,4,4,3,4,3,4,3
+RAG AI,Act 13,Rater 8,3,3,2,2,3,3,3,2
+RAG AI,Act 13,Rater 9,3,4,3,3,4,4,4,3
+RAG AI,Act 13,Rater 10,3,3,3,2,3,3,3,3
+RAG AI,Act 15,Rater 1,4,4,4,4,3,3,3,2
+RAG AI,Act 15,Rater 2,4,4,4,4,4,3,4,
+RAG AI,Act 15,Rater 3,4,3,4,4,4,4,4,3
+RAG AI,Act 15,Rater 4,3,3,2,3,3,3,3,3
+RAG AI,Act 15,Rater 5,4,4,4,4,4,4,4,3
+RAG AI,Act 15,Rater 6,4,4,3,4,4,4,4,3
+RAG AI,Act 15,Rater 7,4,4,2,4,3,3,4,4
+RAG AI,Act 15,Rater 8,3,3,3,3,3,3,3,3
+RAG AI,Act 15,Rater 9,4,3,3,3,4,4,4,3
+RAG AI,Act 15,Rater 10,3,2,2,2,3,3,2,2
+RAG AI,Act 17,Rater 1,4,4,4,4,3,4,4,3
+RAG AI,Act 17,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 17,Rater 3,3,4,4,4,4,4,4,4
+RAG AI,Act 17,Rater 4,4,4,4,4,4,4,4,4
+RAG AI,Act 17,Rater 5,4,3,3,3,4,4,3,4
+RAG AI,Act 17,Rater 6,4,4,4,3,4,4,4,4
+RAG AI,Act 17,Rater 7,4,4,3,4,3,4,2,2
+RAG AI,Act 17,Rater 8,4,3,3,3,3,3,3,3
+RAG AI,Act 17,Rater 9,4,3,4,4,3,3,4,4
+RAG AI,Act 17,Rater 10,3,3,3,3,3,3,2,3
+RAG AI,Act 20,Rater 1,4,4,4,4,3,3,3,3
+RAG AI,Act 20,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 20,Rater 3,1,3,4,4,4,4,4,4
+RAG AI,Act 20,Rater 4,2,3,2,3,2,3,2,2
+RAG AI,Act 20,Rater 5,3,4,4,4,4,3,2,3
+RAG AI,Act 20,Rater 6,3,3,3,3,3,4,2,3
+RAG AI,Act 20,Rater 7,4,3,3,3,4,3,4,4
+RAG AI,Act 20,Rater 8,2,3,3,3,3,3,2,2
+RAG AI,Act 20,Rater 9,3,4,4,3,4,4,4,3
+RAG AI,Act 20,Rater 10,2,3,2,2,2,3,2,2
+RAG AI,Act 24,Rater 1,4,2,4,4,4,4,4,4
+RAG AI,Act 24,Rater 2,4,3,3,4,4,2,4,4
+RAG AI,Act 24,Rater 3,2,2,3,3,4,2,2,3
+RAG AI,Act 24,Rater 4,2,3,2,3,2,2,2,2
+RAG AI,Act 24,Rater 5,4,3,3,3,4,4,4,4
+RAG AI,Act 24,Rater 6,2,2,2,3,0,2,2,0
+RAG AI,Act 24,Rater 7,4,3,4,4,3,4,4,3
+RAG AI,Act 24,Rater 8,2,2,2,2,2,3,2,2
+RAG AI,Act 24,Rater 9,3,2,3,3,3,2,3,4
+RAG AI,Act 24,Rater 10,2,1,2,2,2,2,1,1
+RAG AI,Act 27,Rater 1,4,4,4,4,3,3,2,2
+RAG AI,Act 27,Rater 2,2,1,1,2,1,1,3,2
+RAG AI,Act 27,Rater 3,4,3,4,4,4,4,4,4
+RAG AI,Act 27,Rater 4,3,3,3,2,2,2,3,3
+RAG AI,Act 27,Rater 5,3,2,2,3,3,2,3,2
+RAG AI,Act 27,Rater 6,3,1,2,2,3,2,3,3
+RAG AI,Act 27,Rater 7,4,2,4,3,4,3,3,3
+RAG AI,Act 27,Rater 8,4,4,3,3,3,2,3,3
+RAG AI,Act 27,Rater 9,4,3,3,4,3,2,4,3
+RAG AI,Act 27,Rater 10,2,2,1,2,1,1,2,2
+RAG AI,Act 28,Rater 1,4,3,4,4,3,4,4,3
+RAG AI,Act 28,Rater 2,4,4,4,4,4,4,4,3
+RAG AI,Act 28,Rater 3,4,4,4,4,4,4,4,3
+RAG AI,Act 28,Rater 4,3,4,3,3,4,4,4,3
+RAG AI,Act 28,Rater 5,4,4,3,3,4,4,4,4
+RAG AI,Act 28,Rater 6,4,3,3,3,4,4,4,3
+RAG AI,Act 28,Rater 7,3,4,3,4,4,3,4,4
+RAG AI,Act 28,Rater 8,4,4,3,2,3,4,4,3
+RAG AI,Act 28,Rater 9,4,4,4,4,4,4,4,3
+RAG AI,Act 28,Rater 10,3,4,3,3,3,3,3,3
+RAG AI,Act 31,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 31,Rater 2,4,4,4,4,4,4,4,4
+RAG AI,Act 31,Rater 3,4,4,4,4,4,4,4,4
+RAG AI,Act 31,Rater 4,4,4,3,4,4,4,4,4
+RAG AI,Act 31,Rater 5,2,2,3,2,3,4,2,3
+RAG AI,Act 31,Rater 6,4,2,4,4,3,4,3,3
+RAG AI,Act 31,Rater 7,4,3,3,3,4,3,3,2
+RAG AI,Act 31,Rater 8,4,4,4,4,4,3,3,3
+RAG AI,Act 31,Rater 9,4,4,4,4,4,3,4,4
+RAG AI,Act 31,Rater 10,3,3,3,3,3,3,2,2
+RAG AI,Act 34,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 34,Rater 2,2,4,4,4,2,1,4,3
+RAG AI,Act 34,Rater 3,4,3,4,4,4,4,3,3
+RAG AI,Act 34,Rater 4,3,2,3,3,3,3,3,3
+RAG AI,Act 34,Rater 5,3,3,3,3,3,3,3,2
+RAG AI,Act 34,Rater 6,3,3,3,3,4,4,2,3
+RAG AI,Act 34,Rater 7,4,4,4,3,4,3,3,2
+RAG AI,Act 34,Rater 8,3,1,3,3,3,3,3,3
+RAG AI,Act 34,Rater 9,4,4,4,4,3,3,4,4
+RAG AI,Act 34,Rater 10,3,2,3,2,3,3,3,2
+RAG AI,Act 37,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 37,Rater 2,4,2,3,3,4,2,4,4
+RAG AI,Act 37,Rater 3,3,4,4,4,4,4,4,4
+RAG AI,Act 37,Rater 4,1,1,2,2,1,2,1,1
+RAG AI,Act 37,Rater 5,3,2,3,3,3,2,3,4
+RAG AI,Act 37,Rater 6,4,2,4,4,4,3,3,4
+RAG AI,Act 37,Rater 7,3,4,2,4,4,3,4,4
+RAG AI,Act 37,Rater 8,2,2,2,2,1,2,2,2
+RAG AI,Act 37,Rater 9,4,4,4,4,4,3,4,4
+RAG AI,Act 37,Rater 10,2,2,2,2,1,2,2,2
+RAG AI,Act 38,Rater 1,4,4,4,4,4,4,4,4
+RAG AI,Act 38,Rater 2,4,3,4,4,4,2,4,4
+RAG AI,Act 38,Rater 3,4,4,4,4,4,4,2,3
+RAG AI,Act 38,Rater 4,1,1,2,2,2,3,2,2
+RAG AI,Act 38,Rater 5,3,3,3,3,4,4,2,3
+RAG AI,Act 38,Rater 6,4,2,3,4,4,4,3,4
+RAG AI,Act 38,Rater 7,3,3,3,4,4,4,3,3
+RAG AI,Act 38,Rater 8,2,2,3,3,2,2,3,3
+RAG AI,Act 38,Rater 9,4,4,4,4,4,3,4,4
+RAG AI,Act 38,Rater 10,2,1,2,2,2,3,2,2
+RAG AI,Act 39,Rater 1,4,2,3,4,3,3,3,3
+RAG AI,Act 39,Rater 2,1,1,1,1,2,1,2,2
+RAG AI,Act 39,Rater 3,2,2,3,2,4,4,1,1
+RAG AI,Act 39,Rater 4,2,2,2,2,2,3,2,2
+RAG AI,Act 39,Rater 5,2,1,2,2,3,3,2,1
+RAG AI,Act 39,Rater 6,2,2,3,3,3,2,2,2
+RAG AI,Act 39,Rater 7,3,1,2,2,3,2,3,2
+RAG AI,Act 39,Rater 8,2,3,3,3,3,3,3,2
+RAG AI,Act 39,Rater 9,3,2,3,3,3,3,3,3
+RAG AI,Act 39,Rater 10,2,2,1,2,1,2,1,1

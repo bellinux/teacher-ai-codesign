@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+nbformat
+nbclient
+nbconvert
+ipykernel
+jinja2
+
+# only to generate the corpus again
+google-genai
