@@ -1,8 +1,8 @@
-# Teachers designing physical computing activities with peers and with AI assistants
+# From Peer to Co-Pilot: teachers designing activities with peers and with AI assistants
 
-Data, analysis and materials of the study *From Peer to Co-Pilot: Teachers Designing Physical Computing Activities With Artificial Intelligence* (Amanda Sandoval, Alessio Bellino and Jorge Baier, Pontificia Universidad Católica de Chile).
+Data, analysis and materials of the study *From Peer to Co-Pilot* (Amanda Sandoval, Alessio Bellino and Jorge Baier, Pontificia Universidad Católica de Chile).
 
-Twenty-one in-service secondary teachers in Chile designed physical computing activities in three conditions: with other teachers, with a scaffolded AI assistant, and with the same assistant given access to a corpus of activity ideas (RAG). Ten raters scored the 40 resulting activities.
+Twenty-one in-service secondary teachers in Chile designed computational thinking activities, through physical computing, in three conditions: with other teachers, with a scaffolded AI assistant, and with the same assistant given access to a corpus of activity ideas (RAG). Ten raters scored the 40 resulting activities.
 
 | Folder | Content |
 |---|---|

@@ -386,6 +386,10 @@ def needed_correlation(rag):
     return (rag.var(ddof=1) + scaffolded.var(ddof=1) - largest_variance) / (2 * rag.std(ddof=1) * scaffolded.std(ddof=1))
 threshold = [needed_correlation(x) for x in left_out]
 print(f"Correlation needed for p < 0.05: from {min(threshold):.2f} to {max(threshold):.2f}, median {np.median(threshold):.2f}")
+print(f"Cases in which it must be above 0.8: {sum(t > .8 for t in threshold)} of 21")
+# The size of the gap hardly depends on which questionnaire is left out
+gaps_paired = [x.mean() - scaffolded.mean() for x in left_out]
+print(f"Gap between the means in the 21 cases: from {min(gaps_paired):.1f} to {max(gaps_paired):.1f} points, median {np.median(gaps_paired):.1f}")
 ''')
 md(r'''
 **Reading.** The gap could be significant only if the teachers who scored one assistant high also strongly tended to score the other high: a correlation of about 0.7 in the most favorable of the 21 cases, and above 0.8 in most of them.
